@@ -1,0 +1,210 @@
+{
+  "horizon": 10,
+  "generated_utc": "2027-01-02T03:32:35+00:00",
+  "market": {
+    "as_of": "2026-12-31",
+    "current_vol_ann": 20.38,
+    "forecast_vol_ann": 16.85,
+    "change_pct": -17.3,
+    "direction": "falling",
+    "regime": "normal",
+    "current_regime": "stressed",
+    "regime_bands_ann": {
+      "calm_max": 9.75,
+      "normal_max": 20.13
+    },
+    "forecast_lo_ann": 11.19,
+    "forecast_hi_ann": 25.37,
+    "nominal_coverage": 0.8,
+    "measured_coverage": 0.7796,
+    "drivers": [
+      {
+        "feature": "drawdown_63",
+        "contribution_vol_pts": 2.592099290471994
+      },
+      {
+        "feature": "log_rv_q",
+        "contribution_vol_pts": 0.9013133900063863
+      },
+      {
+        "feature": "log_gk_w",
+        "contribution_vol_pts": -0.9511696464553872
+      },
+      {
+        "feature": "log_gk_d",
+        "contribution_vol_pts": 0.8096609841531865
+      },
+      {
+        "feature": "ret_5",
+        "contribution_vol_pts": 0.7830532728900614
+      },
+      {
+        "feature": "log_rv_m",
+        "contribution_vol_pts": 0.5373903650417304
+      },
+      {
+        "feature": "log_rv_w",
+        "contribution_vol_pts": -0.25458545792192666
+      },
+      {
+        "feature": "log_pk_d",
+        "contribution_vol_pts": 0.16413320993444813
+      }
+    ],
+    "meta": {
+      "panel": "market",
+      "horizon": 10,
+      "model": "gbm",
+      "params": {
+        "n_estimators": 300,
+        "max_depth": 2,
+        "learning_rate": 0.03
+      },
+      "training_source": "own",
+      "n_train": 5461,
+      "n_features": 15,
+      "train_start": "2005-04-05",
+      "train_end": "2026-12-16",
+      "regime_thresholds": {
+        "calm_max": -5.092735742745525,
+        "normal_max": -4.367866764676137
+      },
+      "fitted_utc": "2027-01-02T03:32:38+00:00"
+    }
+  },
+  "sectors": {
+    "as_of": "2026-12-31",
+    "ranking": [
+      {
+        "ticker": "XLP",
+        "sector": "Cons. Staples",
+        "current_vol_ann": 12.47,
+        "forecast_vol_ann": 13.12,
+        "change_pct": 5.2,
+        "direction": "rising",
+        "regime": "normal",
+        "stability_rank": 1
+      },
+      {
+        "ticker": "XLRE",
+        "sector": "Real Estate",
+        "current_vol_ann": 13.96,
+        "forecast_vol_ann": 13.35,
+        "change_pct": -4.3,
+        "direction": "falling",
+        "regime": "normal",
+        "stability_rank": 2
+      },
+      {
+        "ticker": "XLU",
+        "sector": "Utilities",
+        "current_vol_ann": 14.06,
+        "forecast_vol_ann": 13.63,
+        "change_pct": -3.1,
+        "direction": "falling",
+        "regime": "normal",
+        "stability_rank": 3
+      },
+      {
+        "ticker": "XLF",
+        "sector": "Financials",
+        "current_vol_ann": 15.34,
+        "forecast_vol_ann": 13.99,
+        "change_pct": -8.8,
+        "direction": "falling",
+        "regime": "normal",
+        "stability_rank": 4
+      },
+      {
+        "ticker": "XLV",
+        "sector": "Health Care",
+        "current_vol_ann": 8.72,
+        "forecast_vol_ann": 14.32,
+        "change_pct": 64.3,
+        "direction": "rising",
+        "regime": "normal",
+        "stability_rank": 5
+      },
+      {
+        "ticker": "XLY",
+        "sector": "Cons. Discretionary",
+        "current_vol_ann": 14.96,
+        "forecast_vol_ann": 16.39,
+        "change_pct": 9.5,
+        "direction": "rising",
+        "regime": "normal",
+        "stability_rank": 6
+      },
+      {
+        "ticker": "XLI",
+        "sector": "Industrials",
+        "current_vol_ann": 17.71,
+        "forecast_vol_ann": 16.84,
+        "change_pct": -5.0,
+        "direction": "falling",
+        "regime": "normal",
+        "stability_rank": 7
+      },
+      {
+        "ticker": "XLC",
+        "sector": "Comm. Services",
+        "current_vol_ann": 21.87,
+        "forecast_vol_ann": 16.93,
+        "change_pct": -22.6,
+        "direction": "falling",
+        "regime": "normal",
+        "stability_rank": 8
+      },
+      {
+        "ticker": "XLE",
+        "sector": "Energy",
+        "current_vol_ann": 22.35,
+        "forecast_vol_ann": 17.26,
+        "change_pct": -22.8,
+        "direction": "falling",
+        "regime": "normal",
+        "stability_rank": 9
+      },
+      {
+        "ticker": "XLB",
+        "sector": "Materials",
+        "current_vol_ann": 13.54,
+        "forecast_vol_ann": 17.27,
+        "change_pct": 27.5,
+        "direction": "rising",
+        "regime": "normal",
+        "stability_rank": 10
+      },
+      {
+        "ticker": "XLK",
+        "sector": "Technology",
+        "current_vol_ann": 33.77,
+        "forecast_vol_ann": 28.04,
+        "change_pct": -16.9,
+        "direction": "falling",
+        "regime": "stressed",
+        "stability_rank": 11
+      }
+    ],
+    "meta": {
+      "panel": "sector",
+      "horizon": 10,
+      "model": "gbm",
+      "params": {
+        "n_estimators": 600,
+        "max_depth": 2,
+        "learning_rate": 0.05
+      },
+      "training_source": "pooled",
+      "n_train": 480051,
+      "n_features": 17,
+      "train_start": "2005-04-05",
+      "train_end": "2026-12-16",
+      "regime_thresholds": {
+        "calm_max": -4.87203262811035,
+        "normal_max": -4.2179739453295735
+      },
+      "fitted_utc": "2027-01-02T03:33:05+00:00"
+    }
+  }
+}
